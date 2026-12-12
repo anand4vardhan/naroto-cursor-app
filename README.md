@@ -1,5 +1,4 @@
-# Naruto Tailed Beast Mode — Windows Desktop Overlay (Option 1)
-
+# Naruto Tailed Beast Mode — Windows Desktop Overlay
 A lightweight native Windows system-tray overlay (`NarutoCursorOverlay.exe`) compiled with built-in `.NET Framework 4.x` (`csc.exe`, zero external installs). It floats click-through above every Windows app and desktop window using `UpdateLayeredWindow` and a global `WH_MOUSE_LL` mouse/wheel hook.
 
 ## Run
